@@ -28,12 +28,12 @@ module = "./src/Checkout.jsx"
 #[START custom-banner.req-properties]
 [extensions.settings]
 [[extensions.settings.fields]]
-key = "title"
+key = "heading"
 type = "single_line_text_field"
-name = "Banner title"
+name = "Banner heading"
 #[END custom-banner.req-properties]
 #[START custom-banner.optional-properties]
-description = "Enter a title for the banner."
+description = "Enter a heading for the banner."
 #[END custom-banner.optional-properties]
 #[START custom-banner.req-properties]
 [[extensions.settings.fields]]
@@ -46,9 +46,9 @@ description = "Enter a description for the banner."
 #[END custom-banner.optional-properties]
 #[START custom-banner.req-properties]
 [[extensions.settings.fields]]
-key = "status"
+key = "tone"
 type = "single_line_text_field"
-name = "Banner status"
+name = "Banner tone"
 #[END custom-banner.req-properties]
 #[START custom-banner.optional-properties]
 [[extensions.settings.fields.validations]]
